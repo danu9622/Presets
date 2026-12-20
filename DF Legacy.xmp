@@ -1,0 +1,112 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="5B53BC72D29C407A9A268C95FC8ACCB8"
+   crs:SupportsAmount="False"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="False"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="15.0"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="-10"
+   crs:Highlights2012="-40"
+   crs:Shadows2012="+15"
+   crs:Whites2012="-15"
+   crs:Blacks2012="+10"
+   crs:Texture="-10"
+   crs:Clarity2012="-10"
+   crs:Dehaze="0"
+   crs:Vibrance="-5"
+   crs:Saturation="-15"
+   crs:HueAdjustmentRed="0"
+   crs:SaturationAdjustmentRed="-10"
+   crs:LuminanceAdjustmentRed="0"
+   crs:HueAdjustmentOrange="+5"
+   crs:SaturationAdjustmentOrange="-10"
+   crs:LuminanceAdjustmentOrange="0"
+   crs:HueAdjustmentYellow="-15"
+   crs:SaturationAdjustmentYellow="-25"
+   crs:LuminanceAdjustmentYellow="0"
+   crs:HueAdjustmentGreen="+40"
+   crs:SaturationAdjustmentGreen="-45"
+   crs:LuminanceAdjustmentGreen="-5"
+   crs:HueAdjustmentAqua="0"
+   crs:SaturationAdjustmentAqua="-30"
+   crs:LuminanceAdjustmentAqua="0"
+   crs:HueAdjustmentBlue="-20"
+   crs:SaturationAdjustmentBlue="-35"
+   crs:LuminanceAdjustmentBlue="0"
+   crs:HueAdjustmentPurple="0"
+   crs:SaturationAdjustmentPurple="-20"
+   crs:LuminanceAdjustmentPurple="0"
+   crs:HueAdjustmentMagenta="0"
+   crs:SaturationAdjustmentMagenta="-20"
+   crs:LuminanceAdjustmentMagenta="0"
+   crs:SplitToningShadowHue="30"
+   crs:SplitToningShadowSaturation="15"
+   crs:SplitToningHighlightHue="45"
+   crs:SplitToningHighlightSaturation="18"
+   crs:SplitToningBalance="0"
+   crs:ColorGradeMidtoneHue="35"
+   crs:ColorGradeMidtoneSat="6"
+   crs:ColorGradeShadowLum="0"
+   crs:ColorGradeMidtoneLum="0"
+   crs:ColorGradeHighlightLum="0"
+   crs:ColorGradeBlending="60"
+   crs:ColorGradeGlobalHue="0"
+   crs:ColorGradeGlobalSat="0"
+   crs:ColorGradeGlobalLum="0"
+   crs:ShadowTint="+5"
+   crs:RedHue="0"
+   crs:RedSaturation="-10"
+   crs:GreenHue="0"
+   crs:GreenSaturation="0"
+   crs:BlueHue="-10"
+   crs:BlueSaturation="-10"
+   crs:GrainAmount="30"
+   crs:GrainSize="30"
+   crs:GrainFrequency="60"
+   crs:PostCropVignetteAmount="-12"
+   crs:PostCropVignetteMidpoint="50"
+   crs:PostCropVignetteFeather="60"
+   crs:PostCropVignetteRoundness="0"
+   crs:PostCropVignetteStyle="1"
+   crs:PostCropVignetteHighlightContrast="0"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name><rdf:Alt><rdf:li xml:lang="x-default">DF Legacy</rdf:li></rdf:Alt></crs:Name>
+   <crs:ShortName><rdf:Alt><rdf:li xml:lang="x-default"/></rdf:Alt></crs:ShortName>
+   <crs:SortName><rdf:Alt><rdf:li xml:lang="x-default"/></rdf:Alt></crs:SortName>
+   <crs:Group><rdf:Alt><rdf:li xml:lang="x-default">DF Essentials</rdf:li></rdf:Alt></crs:Group>
+   <crs:Description><rdf:Alt><rdf:li xml:lang="x-default"/></rdf:Alt></crs:Description>
+   <crs:ToneCurvePV2012><rdf:Seq>
+     <rdf:li>0, 30</rdf:li>
+     <rdf:li>70, 75</rdf:li>
+     <rdf:li>128, 130</rdf:li>
+     <rdf:li>190, 190</rdf:li>
+     <rdf:li>255, 235</rdf:li>
+    </rdf:Seq></crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red><rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq></crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green><rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq></crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue><rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq></crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
