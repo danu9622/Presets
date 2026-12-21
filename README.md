@@ -2,19 +2,17 @@
 
 Free Lightroom presets by **Daniel Frunză** — work in Lightroom Mobile, CC & Classic.
 
-## Packs
+## Pack
 
 | Pack | Presets | Style |
 |---|---|---|
-| [**DF Essentials**](DF%20Essentials/) | 6 | Everyday cinematic colour — portraits, city nights, golden hour, low light |
-| [**Street Pack**](Street%20Pack/) | 5 | Street photography — punchy contrast, warm skin, sunny film, flash at night, B&W |
-| [**DF Collection**](DF%20Collection/) | 14 | The full mix — favourites from both packs plus 9 new looks: film, moody, airy, teal & orange, warm brown, B&W |
+| [**DF Collection**](DF%20Collection/) | 14 | Everyday colour, street, film, moody, airy, teal & orange, warm brown, B&W |
 
-Each folder has its own README describing every preset, plus tips.
+The folder has its own README describing every preset, plus tips.
 
 ## Install
 
-1. Open a pack folder and download its `.zip` (or individual `.xmp` files).
+1. Open the DF Collection folder and download `DF_Collection_Presets.zip` (or individual `.xmp` files).
 2. Import:
    - **Lightroom Mobile:** Presets → ⋯ → Import Presets
    - **Lightroom CC:** File → Import Profiles & Presets
@@ -24,6 +22,6 @@ Each folder has its own README describing every preset, plus tips.
 ## Tips
 
 - Presets are a starting point — adjust exposure and white balance per photo.
-- Use the **Amount** slider to make a look stronger or softer.
+- Use the **Amount** slider to make a look stronger or softer (not available on 03 Core, 04 Cine Yellow and 05 Blue Neon).
 
 Enjoy, and tag me if you use them ✌️
