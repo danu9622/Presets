@@ -8,6 +8,7 @@ Free Lightroom presets by **Daniel Frunză** — work in Lightroom Mobile, CC & 
 |---|---|---|
 | [**DF Essentials**](DF%20Essentials/) | 6 | Everyday cinematic colour — portraits, city nights, golden hour, low light |
 | [**Street Pack**](Street%20Pack/) | 5 | Street photography — punchy contrast, warm skin, sunny film, flash at night, B&W |
+| [**DF Collection**](DF%20Collection/) | 14 | The full mix — favourites from both packs plus 9 new looks: film, moody, airy, teal & orange, warm brown, B&W |
 
 Each folder has its own README describing every preset, plus tips.
 
